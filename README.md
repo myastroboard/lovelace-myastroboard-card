@@ -1,6 +1,6 @@
 # MyAstroBoard Card
 
-[![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
+[![Marketplace](https://img.shields.io/badge/Marketplace-Custom-41BDF5.svg)](https://www.hacs.xyz/docs/marketplace/)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](https://github.com/myastroboard/lovelace-myastroboard-card/blob/main/LICENSE)
 
 A Home Assistant Lovelace card for [MyAstroBoard](https://github.com/myastroboard/myastroboard).
@@ -45,7 +45,22 @@ Every tile opens the entity's *more info* dialog when clicked.
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (recommended)
+
+Home Assistant 2026.11 and newer ship the **Marketplace**, the built-in successor of HACS.
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=myastroboard&repository=lovelace-myastroboard-card&category=plugin)
+
+1. Settings -> **Marketplace** -> **Add from link** (upper-right corner)
+2. GitHub link `https://github.com/myastroboard/lovelace-myastroboard-card`, then **Add**; if
+   asked for the type, pick **Dashboard**
+3. Install **MyAstroBoard Card**, then reload the browser
+
+The Marketplace registers the dashboard resource automatically, unless your dashboard resources
+are managed in YAML (then add it as in *Manual* below, with the `/local/community/...` path the
+Marketplace installed it to).
+
+### HACS (Home Assistant 2026.10 and older)
 
 [![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=myastroboard&repository=lovelace-myastroboard-card&category=plugin)
 
@@ -53,7 +68,8 @@ Every tile opens the entity's *more info* dialog when clicked.
 2. Repository `https://github.com/myastroboard/lovelace-myastroboard-card`, category **Dashboard**
 3. Install **MyAstroBoard Card**, reload the browser when HACS asks
 
-HACS registers the resource automatically.
+HACS registers the resource automatically. Updating Home Assistant to 2026.11 or newer moves the
+card to the Marketplace with nothing to reinstall.
 
 ### Manual
 
@@ -151,7 +167,7 @@ The full list of entities, their JSON keys and the MQTT topics is in the MyAstro
 
 `dist/myastroboard-card.js` is a single, dependency-free ES file (a plain custom element, no Lit
 bundle, no build step). Edit it directly, reload the dashboard (Ctrl+F5) to test. Releases are
-GitHub releases tagged `vX.Y.Z` with the file attached; HACS reads the tag as the version.
+GitHub releases tagged `vX.Y.Z` with the file attached; the Marketplace (HACS) reads the tag as the version.
 
 ### Releasing
 

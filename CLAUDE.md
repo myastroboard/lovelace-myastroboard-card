@@ -1,7 +1,7 @@
 # MyAstroBoard card - instructions for AI coding agents
 
-A Home Assistant Lovelace card (HACS plugin) showing the entities the
-[MyAstroBoard](https://github.com/myastroboard/myastroboard) MQTT / Home Assistant connector
+A Home Assistant Lovelace card (Marketplace / HACS plugin) showing the entities
+the [MyAstroBoard](https://github.com/myastroboard/myastroboard) MQTT / Home Assistant connector
 publishes, in four modes: `sky`, `tonight`, `activity` and `diagnostic`.
 
 ## Organization standards
@@ -23,7 +23,8 @@ card. Do not edit the synced copy: change it in
 ## Hard rules
 
 - **One file, no build, no dependencies.** `dist/myastroboard-card.js` *is* the source: no Lit,
-  no bundler, no npm package, no CDN. HACS serves that file as-is (`hacs.json` points at it).
+  no bundler, no npm package, no CDN. The Marketplace (HACS) serves that file as-is (`hacs.json`
+  points at it).
 - **The entities are a cross-repository contract.** The card finds entities by the domain + suffix
   in `ENTITIES`, which Home Assistant derives from the entity *names* the board's connector declares
   (`myastroboard/backend/connectors/mqtt_payloads.py`, documented in the board's
