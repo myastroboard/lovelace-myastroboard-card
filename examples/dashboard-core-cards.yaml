@@ -1,4 +1,4 @@
-# The same information using only core Home Assistant cards - no custom card, no HACS.
+# The same information using only core Home Assistant cards - no custom card, no Marketplace.
 # Replace "backyard" / "alice" with your own device slugs.
 title: Observatory (core cards)
 views:

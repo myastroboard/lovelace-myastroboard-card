@@ -27,7 +27,7 @@ body:
     id: card-version
     attributes:
       label: Card version
-      description: Shown in the browser console as "MYASTROBOARD-CARD vX.Y.Z", or in HACS
+      description: Shown in the browser console as "MYASTROBOARD-CARD vX.Y.Z", or in the Marketplace (HACS)
       placeholder: "0.2.1"
     validations:
       required: true
